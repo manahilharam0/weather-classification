@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Model outputs and generated files
+results/
+*.pkl
+X_train.csv
+X_test.csv
+y_train.csv
+y_test.csv
+raw_dataset.csv
+
+# Secrets
+kaggle.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
